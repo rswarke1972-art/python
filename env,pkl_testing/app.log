@@ -1,0 +1,14 @@
+2026-02-12 00:58:31,830 | INFO | Application started.
+2026-02-12 00:58:42,215 | WARNING | Data file not found. Creating new file.
+2026-02-12 00:58:42,217 | INFO | Data saved successfully.
+2026-02-12 00:58:42,219 | INFO | Student 'sahil' added/updated.
+2026-02-12 00:58:58,306 | INFO | Data loaded successfully.
+2026-02-12 00:58:58,310 | INFO | Data saved successfully.
+2026-02-12 00:58:58,312 | INFO | Student 'sahil' added/updated.
+2026-02-12 00:59:11,943 | INFO | Data loaded successfully.
+2026-02-12 00:59:11,944 | INFO | Data saved successfully.
+2026-02-12 00:59:11,945 | INFO | Student 'sahil' added/updated.
+2026-02-12 00:59:16,195 | INFO | Data loaded successfully.
+2026-02-12 00:59:16,196 | INFO | Displaying student records:
+2026-02-12 00:59:16,210 | INFO | sahil -> {'marks': 86, 'last_updated': '2026-02-12 00:59:11.944234'}
+2026-02-12 00:59:26,171 | INFO | Program exited by user.
